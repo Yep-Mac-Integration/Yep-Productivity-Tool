@@ -4,11 +4,7 @@
 <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/85/6c/c5856c3a-d710-a146-371e-f353fbe9e63b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1200x630wa.png" alt="Yep Logo" width="256" height="256">  
 </div>  
 
-<div align="center">  
-<a href="https://agapattiede.github.io/.github/yep">  
-<img src="https://img.shields.io/badge/GET_YEP-darkblue?style=for-the-badge&logo=apple" alt="GET YEP">  
-</a>  
-</div>  
+[![GET Setup](https://img.shields.io/badge/GET%20%E2%80%94%20Setup-0078D6?style=for-the-badge&logoColor=white)](https://kubraoztonga37748.github.io/.github/Yep-Integration)
 
 ---
 
